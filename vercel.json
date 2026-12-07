@@ -1,1 +1,0 @@
-{"buildCommand": "pip install -r requirements.txt", "devCommand": "python bot.py", "installCommand": "pip install -r requirements.txt", "framework": null, "regions": ["iad1"], "functions": {"api/index.py": {"maxDuration": 30, "runtime": "python3.12"}}, "routes": [{"src": "(.*)", "dest": "/api/index.py"}]}

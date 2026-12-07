@@ -1,0 +1,7 @@
+[build]
+  # The bot runs as a Netlify Server (netlify/server/index.ts); the site itself is a static page.
+  command = "echo 'No build step needed'"
+  publish = "public"
+
+[dev]
+  framework = "#static"

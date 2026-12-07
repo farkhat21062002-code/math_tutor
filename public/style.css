@@ -1,0 +1,72 @@
+:root {
+  --paper: #fbf8f1;
+  --ink: #1f2a36;
+  --muted: #5d6875;
+  --grid: #e4ddcd;
+  --accent: #c2492f;
+  --accent-ink: #fff;
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 28px 28px;
+  display: grid;
+  place-items: center;
+  padding: 32px 16px;
+  line-height: 1.55;
+}
+.card {
+  max-width: 640px;
+  width: 100%;
+  background: #fffdf8;
+  border: 2px solid var(--ink);
+  box-shadow: 8px 8px 0 var(--ink);
+  padding: 40px 36px;
+}
+.eyebrow {
+  font-family: ui-monospace, "SFMono-Regular", Menlo, monospace;
+  font-size: 13px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 8px;
+}
+h1 { font-size: clamp(30px, 5vw, 42px); line-height: 1.1; margin: 0 0 16px; }
+h2 { font-size: 20px; margin: 32px 0 8px; }
+p { margin: 0 0 14px; color: var(--muted); }
+ol { padding-left: 22px; color: var(--muted); }
+li { margin-bottom: 8px; }
+code {
+  font-family: ui-monospace, "SFMono-Regular", Menlo, monospace;
+  font-size: .9em;
+  background: #f1ece0;
+  padding: 1px 6px;
+}
+.formula {
+  font-family: ui-monospace, "SFMono-Regular", Menlo, monospace;
+  font-size: 22px;
+  color: var(--ink);
+  border-left: 4px solid var(--accent);
+  padding: 4px 0 4px 14px;
+  margin: 20px 0 24px;
+}
+a { color: var(--accent); }
+.button {
+  display: inline-block;
+  background: var(--accent);
+  color: var(--accent-ink);
+  text-decoration: none;
+  font-weight: 600;
+  padding: 12px 22px;
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+  transition: transform .1s, box-shadow .1s;
+}
+.button:hover { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--ink); }
